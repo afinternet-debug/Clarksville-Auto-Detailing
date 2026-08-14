@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /assets/private/
+
+Sitemap: https://clarksvilleautodetailing.com/sitemap.xml
